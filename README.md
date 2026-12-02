@@ -319,6 +319,7 @@
 
 ## Others 
 
+- [DataTreehouse/fastrdf](https://github.com/DataTreehouse/fastrdf) - Fast RDF for Python
 - [Flamingo-tech/Open-AIR](https://github.com/Flamingo-tech/Open-AIR) - Open source system for home ventilation and control via HA
 - [jolietjakeblues/geooptijd](https://github.com/jolietjakeblues/geooptijd) - Geooptijd de opvolger van erfgeo ideeën
 - [bmmeijers/mapedge](https://github.com/bmmeijers/mapedge) - MapEdge: Semi-automatically generate Georeference Annotations for a series of map sheets
