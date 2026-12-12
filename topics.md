@@ -375,7 +375,6 @@
 
 ## cpp 
 
-- [rapidfuzz/RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching in Python using various string metrics
 - [libvips/libvips](https://github.com/libvips/libvips) - A fast image processing library with low memory needs.
 
 ## cryptography 
